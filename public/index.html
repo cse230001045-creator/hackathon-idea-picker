@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hackathon Idea Picker</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Hackathon Idea Picker</h1>
+    <p>Choose a theme and get a project idea from the server.</p>
+    <form>
+      <label for="theme">Theme</label>
+      <select id="theme" name="theme">
+        <option value="campus">Campus</option>
+        <option value="community">Community</option>
+      </select>
+      <button type="submit">Get an idea</button>
+    </form>
+    <p id="result" role="status">Your idea will appear here.</p>
+  </main>
+</body>
+</html>
